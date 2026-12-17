@@ -42,6 +42,7 @@ It is not yet ready for production or real household data.
 - [[Security and Privacy]]
 - [[Development Workflow]]
 - [[Deployment]]
+- [[AI Usage]]
 
 ## Technology Stack
 
